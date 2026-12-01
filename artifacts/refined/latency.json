@@ -1,0 +1,72 @@
+{
+  "status": "ok",
+  "probabilities": {
+    "Fire extinguisher": 0.005047759800834573,
+    "Backpack": 0.9813355972944922,
+    "Hand drill": 0.01258849038299799,
+    "Survivor": 0.0010280864276781493
+  },
+  "fixed_probabilities": {
+    "Fire extinguisher": 0.004657429527833302,
+    "Backpack": 0.9827827095985413,
+    "Hand drill": 0.01161046429861017,
+    "Survivor": 0.0009493300726717281
+  },
+  "sensors": [
+    {
+      "probabilities": {
+        "Fire extinguisher": 3.769443355849944e-05,
+        "Backpack": 0.9999099373817444,
+        "Hand drill": 3.508381269057281e-05,
+        "Survivor": 1.7213036699104123e-05
+      },
+      "quality": [
+        0.9052886838538806,
+        0.9998768888195776
+      ],
+      "entropy": 0.0010227200109511614,
+      "variance": 4.970855282948605e-09,
+      "mutual_information": 8.411746239289641e-05,
+      "one_minus_confidence": 1.990795135498047e-05,
+      "expected_entropy": 0.000938602548558265
+    },
+    {
+      "probabilities": {
+        "Fire extinguisher": 0.03083592839539051,
+        "Backpack": 0.8857284188270569,
+        "Hand drill": 0.07720428705215454,
+        "Survivor": 0.00623132660984993
+      },
+      "quality": [
+        0.9529411792755127,
+        0.002076905220746994
+      ],
+      "entropy": 0.44414618611335754,
+      "variance": 0.0012080486631020904,
+      "mutual_information": 0.01972535252571106,
+      "one_minus_confidence": 0.12360996007919312,
+      "expected_entropy": 0.4244208335876465
+    }
+  ],
+  "reliability": [
+    0.9083420969148917,
+    1.0
+  ],
+  "weights": [
+    0.8373262124872158,
+    0.16267378751278416
+  ],
+  "latency_ms": {
+    "extraction": 22.63671000036993,
+    "classification_and_uncertainty": 2.996622999489773,
+    "fusion": 0.05662500007019844,
+    "total": 25.689957999929902
+  },
+  "median_latency_ms": {
+    "extraction": 8.573330499984877,
+    "classification_and_uncertainty": 1.613047499631648,
+    "fusion": 0.04226300052323495,
+    "total": 10.457526000209327
+  },
+  "timing_repeats": 20
+}

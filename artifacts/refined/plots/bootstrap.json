@@ -1,0 +1,23 @@
+{
+  "clean": {
+    "test_sequences": 5,
+    "bootstrap_95_percent": [
+      -0.004488538082614291,
+      0.022875239437814776
+    ]
+  },
+  "rgb_defocus": {
+    "test_sequences": 5,
+    "bootstrap_95_percent": [
+      -0.1534462027521296,
+      0.0010435466545752892
+    ]
+  },
+  "simultaneous": {
+    "test_sequences": 5,
+    "bootstrap_95_percent": [
+      -0.018247037988804227,
+      0.09002475936295484
+    ]
+  }
+}
