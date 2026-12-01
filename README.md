@@ -30,3 +30,10 @@ The first launch downloads pretrained MobileNet weights. The included checkpoint
 On 481 official test crops, refined fusion achieved 0.944 macro-F1 under strong simulated thermal noise versus 0.907 for equal weights. Under strong RGB defocus it achieved 0.680 versus 0.774. Haar improved clean thermal classification and hurt it under stripe noise. Crop locations come from ground-truth masks.
 
 See the [refined results](artifacts/refined), and the [original benchmark](benchmark.csv).
+
+## References
+
+- **PST900 dataset** — Shivakumar et al., [PST900: RGB-Thermal Calibration, Dataset and Segmentation Network](https://arxiv.org/abs/1909.10980), ICRA 2020.
+- **MobileNetV3-Small** — Howard et al., [Searching for MobileNetV3](https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html), ICCV 2019.
+- **Haar wavelet features** — Mallat, [A Theory for Multiresolution Signal Decomposition: The Wavelet Representation](https://doi.org/10.1109/34.192463), IEEE TPAMI, 1989.
+- **Monte Carlo dropout** — Gal and Ghahramani, [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://proceedings.mlr.press/v48/gal16.html), ICML 2016.
